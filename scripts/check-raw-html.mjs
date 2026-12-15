@@ -47,7 +47,7 @@ function* walk(p) {
   } else if (extname(p) === '.vue') yield p
 }
 
-const TAG_RE = new RegExp(`<(${Object.keys(BANNED).join('|')})(?=[\\s>/])`, 'g')
+const TAG_RE = new RegExp(`<(${Object.keys(BANNED).join('|')})(?=[\\s>/]|$)`, 'g')  // |$:标签名单独占一行(<button 后直接换行)也要算
 let files = 0
 const hits = []
 for (const r of roots) {

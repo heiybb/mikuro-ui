@@ -92,7 +92,7 @@ MiSans(小米,免费商用;嵌入使用时要在 app 里注明用了 MiSans)。�
 ```jsonc
 // app 的 package.json
 "dependencies": {
-  "mikuro-ui": "github:heiybb/mikuro-ui#v0.2.0",
+  "mikuro-ui": "github:heiybb/mikuro-ui#v0.2.1",
   // 库的 peerDependencies 由 app 提供(全站只有一份):
   "vue": "^3.5", "reka-ui": "^2.10", "@vueuse/core": "^14", "vue-sonner": "^2"
 }
